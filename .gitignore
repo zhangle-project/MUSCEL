@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.pth
+*.pt
+*.ckpt
+save_dir/
+data/
+runs/
+logs/
+.venv/
+venv/
